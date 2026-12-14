@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111111">
+
+    <title>PLAYTHINC:: | In Assembly</title>
+
+    <meta name="description"
+        content="PLAYTHINC is building Robotics and Physical AI. In Assembly.">
+
+    <style>
+
+        /* RESET */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #111111;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* HEADER */
+
+        header {
+            padding: 32px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: clamp(23px, 3vw, 31px);
+            font-weight: 900;
+            letter-spacing: -1.8px;
+        }
+
+        .logo span {
+            color: #E52525;
+        }
+
+        .status {
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: #888888;
+        }
+
+        /* MAIN CONTENT */
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 65px 20px 90px;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 5px;
+            font-weight: 700;
+            color: #888888;
+            margin-bottom: 28px;
+        }
+
+        h1 {
+            font-size: clamp(65px, 13vw, 145px);
+            font-weight: 900;
+            letter-spacing: -0.085em;
+            line-height: 0.87;
+        }
+
+        h1 span {
+            color: #E52525;
+        }
+
+        .description {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #999999;
+            line-height: 1.8;
+            max-width: 400px;
+        }
+
+        .divider {
+            width: 48px;
+            height: 3px;
+            background: #E52525;
+            margin: 55px auto 35px;
+        }
+
+        /* FEEDBACK FORM */
+
+        .feedback {
+            width: 100%;
+            max-width: 450px;
+            text-align: left;
+        }
+
+        .feedback h2 {
+            font-size: 17px;
+            font-weight: 800;
+            margin-bottom: 9px;
+        }
+
+        .feedback p {
+            font-size: 12px;
+            color: #888888;
+            margin-bottom: 22px;
+            line-height: 1.6;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            border: 1px solid #383838;
+            background: #191919;
+            color: #ffffff;
+            padding: 16px;
+            margin-bottom: 13px;
+            font-family: inherit;
+            font-size: 13px;
+            outline: none;
+            border-radius: 0;
+            transition: border 0.2s ease;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            color: #777777;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: #E52525;
+        }
+
+        textarea {
+            height: 115px;
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            padding: 17px;
+            border: none;
+            background: #E52525;
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        button:hover {
+            background: #ffffff;
+            color: #111111;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 25px 7%;
+            border-top: 1px solid #303030;
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            flex-wrap: wrap;
+            font-size: 10px;
+            color: #777777;
+            letter-spacing: 1px;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 600px) {
+
+            header {
+                padding: 25px 6%;
+            }
+
+            .status {
+                font-size: 8px;
+                letter-spacing: 1px;
+            }
+
+            main {
+                padding: 75px 22px 75px;
+            }
+
+            h1 {
+                font-size: clamp(65px, 15vw, 95px);
+            }
+
+            .description {
+                font-size: 13px;
+            }
+
+            footer {
+                padding: 20px 6%;
+                font-size: 9px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+            PLAYTHINC<span>::</span>
+        </div>
+
+        <div class="status">
+             
+        </div>
+
+    </header>
+
+
+    <!-- MAIN -->
+
+    <main>
+
+        <div class="eyebrow">
+            ROBOTICS / PHYSICAL AI
+        </div>
+
+        <h1>
+            IN<br>
+            ASSEMBLY<span>.</span>
+        </h1>
+
+        <p class="description">
+            We're putting things together //
+        </p>
+
+        <div class="divider"></div>
+
+
+        <!-- CONTACT FORM -->
+
+        <section class="feedback">
+
+            <h2>Have something to say?</h2>
+
+            <p>
+                Ideas, collaborations, questions or just a hello.
+                We're listening.
+            </p>
+
+            <form
+                action="https://formsubmit.co/supportgpkp@gmail.com"
+                method="POST"
+            >
+
+                <!-- EMAIL SETTINGS -->
+
+                <input
+                    type="hidden"
+                    name="_subject"
+                    value="New message from PLAYTHINC website"
+                >
+
+                <input
+                    type="hidden"
+                    name="_captcha"
+                    value="true"
+                >
+
+                <input
+                    type="hidden"
+                    name="_template"
+                    value="table"
+                >
+
+                <!-- HONEYPOT SPAM PROTECTION -->
+
+                <input
+                    type="text"
+                    name="_honey"
+                    style="display:none"
+                    tabindex="-1"
+                    autocomplete="off"
+                >
+
+                <!-- USER DETAILS -->
+
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Your name"
+                    autocomplete="name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Your email"
+                    autocomplete="email"
+                    required
+                >
+
+                <textarea
+                    name="message"
+                    placeholder="What's on your mind?"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    SEND MESSAGE ↗
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <span>
+            © 2026 PLAYTHINC
+        </span>
+
+        <span>
+            :-)        </span>
+
+    </footer>
+
+</body>
+
+</html>
